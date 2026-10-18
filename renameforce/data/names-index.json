@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-11T21:47:57Z",
+  "generated_at": "2026-10-18T03:02:44Z",
   "products": [
     {
       "id": "sales-cloud",
@@ -142,7 +142,7 @@
     },
     {
       "id": "experience-cloud",
-      "current_name": "Self-Service",
+      "current_name": "Experience Cloud",
       "status": "active",
       "aliases": [
         "Communities",
@@ -163,14 +163,6 @@
         {
           "name": "Community Cloud",
           "ended": "2021-02"
-        },
-        {
-          "name": "Experience Cloud",
-          "ended": "2025-10"
-        },
-        {
-          "name": "Agentforce Service Portal",
-          "ended": "2026-09"
         }
       ]
     },
@@ -286,7 +278,7 @@
     },
     {
       "id": "retail-cloud",
-      "current_name": "Retail Cloud",
+      "current_name": "Salesforce Point of Sale",
       "status": "active",
       "aliases": [
         "PredictSpring Cloud POS"
@@ -296,6 +288,10 @@
         {
           "name": "PredictSpring",
           "ended": "2024-09"
+        },
+        {
+          "name": "Retail Cloud",
+          "ended": "2026-03"
         }
       ]
     },
@@ -951,7 +947,7 @@
     },
     {
       "id": "omnistudio",
-      "current_name": "Salesforce OmniStudio",
+      "current_name": "Salesforce Omnistudio",
       "status": "active",
       "aliases": [],
       "legacy_aliases": [],
@@ -1209,6 +1205,27 @@
       "past_names": [
         {
           "name": "Out of Region Disaster Recovery",
+          "ended": "2025"
+        }
+      ]
+    },
+    {
+      "id": "salesforce-backup-recover",
+      "current_name": "Salesforce Backup & Recover",
+      "status": "active",
+      "aliases": [],
+      "legacy_aliases": [],
+      "past_names": [
+        {
+          "name": "OwnBackup",
+          "ended": "2023-10"
+        },
+        {
+          "name": "Own",
+          "ended": "2024"
+        },
+        {
+          "name": "Own from Salesforce",
           "ended": "2025"
         }
       ]

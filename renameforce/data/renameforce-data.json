@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-10-11T21:47:57Z",
+  "generated_at": "2026-10-18T03:02:44Z",
   "products": [
     {
       "id": "sales-cloud",
@@ -166,15 +166,13 @@
         "Self Service"
       ],
       "status": "active",
-      "notes": "Digital experiences and portals for customer and partner self-service. Replaced the legacy Customer Portal and Partner Portal. 'Alumni Cloud' was vertical solution branding and templates for higher education, not an official product rename. The Experience Cloud name was often confused with Lightning Experience and generic 'customer experience' terms. Partner relationship management capabilities were split out into Partner Cloud. Still uses Experience Builder as the site builder tool. Now sold as the Self-Service add-on for Service Cloud, with Service Portal licenses.",
+      "notes": "Digital experiences and portals for customer and partner self-service. Replaced the legacy Customer Portal and Partner Portal. 'Alumni Cloud' was a vertical solution branding and templates for higher education, not an official product rename. The Experience Cloud name was often confused with Lightning Experience and generic 'customer experience' terms. Partner relationship management capabilities were split out into Partner Cloud. Still uses Experience Builder as the site builder tool.",
       "timeline": [
         { "name": "Salesforce Communities", "start": { "y": 2013 }, "end": { "y": 2016 } },
         { "name": "Community Cloud", "start": { "y": 2016 }, "end": { "y": 2021, "m": 2 } },
-        { "name": "Experience Cloud", "start": { "y": 2021, "m": 2 }, "end": { "y": 2025, "m": 10 } },
-        { "name": "Agentforce Service Portal", "start": { "y": 2025, "m": 10 }, "end": { "y": 2026, "m": 9 } },
-        { "name": "Self-Service", "start": { "y": 2026, "m": 9 }, "end": null }
+        { "name": "Experience Cloud", "start": { "y": 2021, "m": 2 }, "end": null }
       ],
-      "current_name": "Self-Service",
+      "current_name": "Experience Cloud",
       "first_used": { "y": 2013 },
       "last_updated": { "y": 2026, "m": 9 }
     },
@@ -302,11 +300,12 @@
       "notes": "Cloud-native Point of Sale system that brings online and offline shopping experiences together. Features mobile-first mPOS, clienteling, endless aisle, and store fulfillment capabilities. Integrates natively with Commerce Cloud, Service Cloud, and other Salesforce clouds.",
       "timeline": [
         { "name": "PredictSpring", "start": { "y": 2013 }, "end": { "y": 2024, "m": 9 } },
-        { "name": "Retail Cloud", "start": { "y": 2024, "m": 9 }, "end": null }
+        { "name": "Retail Cloud", "start": { "y": 2024, "m": 9 }, "end": { "y": 2026, "m": 3 } },
+        { "name": "Salesforce Point of Sale", "start": { "y": 2026, "m": 3 }, "end": null }
       ],
-      "current_name": "Retail Cloud",
+      "current_name": "Salesforce Point of Sale",
       "first_used": { "y": 2013 },
-      "last_updated": { "y": 2024, "m": 9 }
+      "last_updated": { "y": 2026, "m": 3 }
     },
     {
       "id": "marketing-cloud-core",
@@ -995,14 +994,15 @@
       "vendor_origin": "Vlocity",
       "aliases": [],
       "status": "active",
-      "notes": "Declarative tools for industry apps (FlexCards, OmniScripts, Data Mapper formerly DataRaptor).",
+      "notes": "Declarative tools for industry apps (FlexCards, OmniScripts, Data Mapper formerly DataRaptor). Salesforce adopted the Omnistudio capitalization in the Winter '25 release, while older materials and docs may still use OmniStudio.",
       "timeline": [
         { "name": "Vlocity OmniStudio", "start": { "y": 2019 }, "end": { "y": 2020 } },
-        { "name": "Salesforce OmniStudio", "start": { "y": 2020 }, "end": null }
+        { "name": "Salesforce OmniStudio", "start": { "y": 2020 }, "end": { "y": 2024, "m": 11 } },
+        { "name": "Salesforce Omnistudio", "start": { "y": 2024, "m": 11 }, "end": null }
       ],
-      "current_name": "Salesforce OmniStudio",
+      "current_name": "Salesforce Omnistudio",
       "first_used": { "y": 2019 },
-      "last_updated": { "y": 2020 }
+      "last_updated": { "y": 2024, "m": 11 }
     },
     {
       "id": "omnistudio-data-mapper",
@@ -1284,6 +1284,23 @@
         { "name": "Advanced Cross-Region Continuity", "start": { "y": 2025 }, "end": null }
       ],
       "current_name": "Advanced Cross-Region Continuity",
+      "first_used": { "y": 2015 },
+      "last_updated": { "y": 2025 }
+    },
+    {
+      "id": "salesforce-backup-recover",
+      "category": "Platform",
+      "vendor_origin": "OwnBackup",
+      "aliases": [],
+      "status": "active",
+      "notes": "Data backup and recovery solution for Salesforce data protection, restoration, and governance. Salesforce's official product page identifies the current offering as Salesforce Backup & Recover and says it was formerly Own Recover.",
+      "timeline": [
+        { "name": "OwnBackup", "start": { "y": 2015 }, "end": { "y": 2023, "m": 10 } },
+        { "name": "Own", "start": { "y": 2023, "m": 10 }, "end": { "y": 2024 } },
+        { "name": "Own from Salesforce", "start": { "y": 2024 }, "end": { "y": 2025 } },
+        { "name": "Salesforce Backup & Recover", "start": { "y": 2025 }, "end": null }
+      ],
+      "current_name": "Salesforce Backup & Recover",
       "first_used": { "y": 2015 },
       "last_updated": { "y": 2025 }
     },
