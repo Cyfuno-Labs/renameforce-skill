@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-10-18T03:02:44Z",
+  "generated_at": "2026-10-20T13:42:06Z",
   "products": [
     {
       "id": "sales-cloud",
@@ -1735,9 +1735,10 @@
         "Next Generation DevOps Center"
       ],
       "status": "active",
-      "notes": "Point-and-click change and release management for Salesforce, tracking work items and promoting changes through a source-control-backed pipeline as an alternative to change sets. Originally a managed package, it became a built-in platform app in Spring '26.",
+      "notes": "Point-and-click change and release management for Salesforce, tracking work items and promoting changes through a source-control-backed pipeline as an alternative to change sets. Salesforce used the 'next-generation DevOps Center' label during the transition before the product was rebranded to Lifecycle Center.",
       "timeline": [
-        { "name": "DevOps Center", "start": { "y": 2022 }, "end": { "y": 2026, "m": 9 } },
+        { "name": "DevOps Center", "start": { "y": 2022 }, "end": { "y": 2025, "m": 9 } },
+        { "name": "next-generation DevOps Center", "start": { "y": 2025, "m": 9 }, "end": { "y": 2026, "m": 9 } },
         { "name": "Lifecycle Center", "start": { "y": 2026, "m": 9 }, "end": null }
       ],
       "current_name": "Lifecycle Center",

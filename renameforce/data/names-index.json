@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-18T03:02:44Z",
+  "generated_at": "2026-10-20T13:42:06Z",
   "products": [
     {
       "id": "sales-cloud",
@@ -1659,6 +1659,10 @@
       "past_names": [
         {
           "name": "DevOps Center",
+          "ended": "2025-09"
+        },
+        {
+          "name": "next-generation DevOps Center",
           "ended": "2026-09"
         }
       ]
