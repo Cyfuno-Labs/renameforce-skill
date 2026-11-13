@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-10-20T13:42:06Z",
+  "generated_at": "2026-11-13T20:38:12Z",
   "products": [
     {
       "id": "sales-cloud",
@@ -688,7 +688,7 @@
         "Headless 360 Platform"
       ],
       "status": "active",
-      "notes": "Headless Toolkit is one of the products under the AIforce (now SIforce) umbrella.",
+      "notes": "Headless Toolkit is one of the products under the AIforce umbrella.",
       "timeline": [
         { "name": "Headless 360", "start": { "y": 2026, "m": 4 }, "end": { "y": 2026, "m": 9 } },
         { "name": "Headless Toolkit", "start": { "y": 2026, "m": 9 }, "end": null }
@@ -1187,15 +1187,16 @@
         "AI Force"
       ],
       "status": "active",
-      "notes": "Live interface layer that brings Salesforce data, workflows, permissions, and security to any AI interface or agent. Grew out of the April 2026 Headless 360 announcement and was branded AIforce at the Dreamforce 2026 keynote; spans Claudeforce (Salesforce in Claude), Slackforce, and Agentforce Coworker. Benioff declared AIforce officially SIforce on October 9, 2026.",
+      "notes": "Live interface layer that brings Salesforce data, workflows, permissions, and security to any AI interface or agent. Grew out of the April 2026 Headless 360 announcement and was branded AIforce at the Dreamforce 2026 keynote; spans Claudeforce (Salesforce in Claude), Slackforce, and Agentforce Coworker. Benioff declared it officially SIforce on October 9, 2026, then it went back to AIforce two days later.",
       "timeline": [
         { "name": "Headless 360", "start": { "y": 2026, "m": 4 }, "end": { "y": 2026, "m": 9 } },
         { "name": "AIforce", "start": { "y": 2026, "m": 9, "d": 15 }, "end": { "y": 2026, "m": 10, "d": 9 } },
-        { "name": "SIforce", "start": { "y": 2026, "m": 10, "d": 9 }, "end": null }
+        { "name": "SIforce", "start": { "y": 2026, "m": 10, "d": 9 }, "end": { "y": 2026, "m": 10, "d": 11 } },
+        { "name": "AIforce", "start": { "y": 2026, "m": 10, "d": 11 }, "end": null }
       ],
-      "current_name": "SIforce",
+      "current_name": "AIforce",
       "first_used": { "y": 2026, "m": 4 },
-      "last_updated": { "y": 2026, "m": 10, "d": 9 }
+      "last_updated": { "y": 2026, "m": 10, "d": 11 }
     },
     {
       "id": "salesforce-in-claude",
@@ -1716,7 +1717,7 @@
         "Vibe Codey"
       ],
       "status": "active",
-      "notes": "AI-powered IDE extension for enterprise vibe coding - using natural language to generate production-ready Salesforce applications and agents. Features Vibe Codey, an AI coding agent that acts as a pair programmer. Works with VS Code-compatible IDEs and integrates with Salesforce ALM products. Initially communicated as 'Vibe Codey' but that's the name of the AI agent within the product. One of the products that makes up AIforce (now SIforce).",
+      "notes": "AI-powered IDE extension for enterprise vibe coding - using natural language to generate production-ready Salesforce applications and agents. Features Vibe Codey, an AI coding agent that acts as a pair programmer. Works with VS Code-compatible IDEs and integrates with Salesforce ALM products. Initially communicated as 'Vibe Codey' but that's the name of the AI agent within the product. One of the products that makes up AIforce.",
       "timeline": [
         { "name": "Code Builder", "start": { "y": 2022 }, "end": { "y": 2025, "m": 10 } },
         { "name": "Agentforce Vibes", "start": { "y": 2025, "m": 10 }, "end": null }

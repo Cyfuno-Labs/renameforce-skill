@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-20T13:42:06Z",
+  "generated_at": "2026-11-13T20:38:12Z",
   "products": [
     {
       "id": "sales-cloud",
@@ -1117,7 +1117,7 @@
     },
     {
       "id": "aiforce",
-      "current_name": "SIforce",
+      "current_name": "AIforce",
       "status": "active",
       "aliases": [
         "AI Force"
@@ -1129,7 +1129,7 @@
           "ended": "2026-09"
         },
         {
-          "name": "AIforce",
+          "name": "SIforce",
           "ended": "2026-10"
         }
       ]
