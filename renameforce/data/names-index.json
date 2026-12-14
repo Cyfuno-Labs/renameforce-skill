@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-13T20:38:12Z",
+  "generated_at": "2026-12-14T02:58:37Z",
   "products": [
     {
       "id": "sales-cloud",
@@ -1882,6 +1882,22 @@
         {
           "name": "Agentforce Supply Chain",
           "ended": "2026-04"
+        }
+      ]
+    },
+    {
+      "id": "salesforce-maestro",
+      "current_name": "Salesforce Maestro",
+      "status": "active",
+      "aliases": [
+        "Maestro",
+        "Maestro by MeshMesh"
+      ],
+      "legacy_aliases": [],
+      "past_names": [
+        {
+          "name": "MeshMesh",
+          "ended": "2026-12"
         }
       ]
     }

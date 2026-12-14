@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-13T20:38:12Z",
+  "generated_at": "2026-12-14T02:58:37Z",
   "products": [
     {
       "id": "sales-cloud",
@@ -2002,6 +2002,24 @@
       "current_name": "Agentforce Operations",
       "first_used": { "y": 2021 },
       "last_updated": { "y": 2026, "m": 4 }
+    },
+    {
+      "id": "salesforce-maestro",
+      "category": "Developer Tools",
+      "vendor_origin": "MeshMesh",
+      "aliases": [
+        "Maestro",
+        "Maestro by MeshMesh"
+      ],
+      "status": "active",
+      "notes": "Agentic architect that plans and carries out Salesforce implementation, build, optimization, and migration work from a described outcome, drawing on an org's configuration across 40+ Salesforce products. Built on MeshMesh (founded 2023 by David DeVore, Kevin Nuest, and Calvin Hoenes), whose team joined Salesforce in July 2026; Salesforce's July 24, 2026 filing calls it an acquisition. Announced as Salesforce Maestro on the December 2, 2026 Q3 FY27 earnings call, in beta with 1,000+ customers and ServiceNow migrations first; general availability expected early 2027.",
+      "timeline": [
+        { "name": "MeshMesh", "start": { "y": 2023 }, "end": { "y": 2026, "m": 12 } },
+        { "name": "Salesforce Maestro", "start": { "y": 2026, "m": 12 }, "end": null }
+      ],
+      "current_name": "Salesforce Maestro",
+      "first_used": { "y": 2023 },
+      "last_updated": { "y": 2026, "m": 12 }
     }
   ]
 }
